@@ -709,5 +709,3 @@ Regla de memoria para los casos habituales: **cada dato, de la clave, de toda la
 </details>
 
 ---
-
-**📚 Material base:** *Normalización de Bases de Datos*, Univ. Mayerly Belen Coro, diapositivas 3–17, 28–31. Se desarrollaron explicaciones adicionales, ejemplos con múltiples registros, precisiones técnicas, un caso integrador de universidad, código MySQL y ejercicios de práctica. El alcance se limita a 1FN, 2FN y 3FN.
