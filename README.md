@@ -660,52 +660,5 @@ Se conservan los dos préstamos y sus tres asociaciones con libros.
 
 <a id="capitulo-9"></a>
 
----
 
-## 🏁 9. Resumen y autoevaluación
 
-| Forma | Requisito | Problema que corrige | Pregunta para identificarlo |
-|---|---|---|---|
-| 1FN | Valores atómicos | Listas y grupos repetidos | ¿Hay varios valores en una celda? |
-| 2FN | Cumple 1FN; sin dependencias parciales de atributos no primos | Datos que dependen de parte de una clave candidata | ¿Necesito toda la clave compuesta para conocer este atributo? |
-| 3FN | Cumple 2FN; elimina dependencias transitivas problemáticas | Datos descriptivos que dependen de otros atributos no clave | ¿Este atributo pertenece realmente a otra entidad? |
-
-Regla de memoria para los casos habituales: **cada dato, de la clave, de toda la clave y de nada más que la clave.**
-
-### ⚠️ Errores frecuentes
-
-- Creer que 1FN elimina todas las repeticiones.
-- Confundir una clave foránea repetida con un error de normalización.
-- Crear un ID artificial y asumir que desaparecieron las dependencias originales.
-- Confundir dependencia parcial (parte de una clave) con transitiva (cadena de dependencias).
-- Borrar la clave foránea al separar tablas y perder las relaciones.
-- Suponer dependencias por coincidencias en una pequeña muestra.
-- Separar atributos arbitrariamente sin verificar que sea posible reconstruir los datos originales.
-
-### ✅ Lista de comprobación
-
-- [ ] Identifiqué qué representa cada fila.
-- [ ] Determiné las claves candidatas y elegí la primaria.
-- [ ] Definí las reglas del negocio y dependencias funcionales.
-- [ ] Eliminé listas y grupos repetidos.
-- [ ] Eliminé dependencias parciales.
-- [ ] Eliminé dependencias transitivas problemáticas.
-- [ ] Definí las claves foráneas necesarias.
-- [ ] Comprobé que las uniones reconstruyen la información sin perder registros ni inventar combinaciones.
-
-### 💡 Preguntas rápidas
-
-1. ¿Una tabla con una lista de tres materias en una celda cumple 1FN?
-2. ¿Qué forma normal elimina dependencias parciales?
-3. ¿Qué forma normal resuelve la cadena empleado → departamento → nombre_departamento?
-4. ¿Es incorrecto que una misma clave foránea aparezca varias veces?
-5. ¿Agregar una clave primaria artificial elimina automáticamente las dependencias parciales y transitivas?
-
-<details>
-<summary>🔍 Ver respuestas</summary>
-
-1. No. 2. Segunda forma normal. 3. Tercera forma normal, en el ejemplo habitual. 4. No; puede representar una relación de uno a muchos. 5. No; hay que analizar todas las claves candidatas y las dependencias reales.
-
-</details>
-
----
